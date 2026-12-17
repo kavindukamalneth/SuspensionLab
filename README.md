@@ -12,6 +12,10 @@ SuspensionLab implements a two-degree-of-freedom
 quarter-car suspension model to investigate vehicle
 response under road disturbances.
 
+## Simulation Preview
+
+![SuspensionLab V1](simulator_v1.png)
+
 ## Current Features — V1.0
 
 - Physics-based suspension modelling
